@@ -12,7 +12,7 @@ Create a bot account:
 4. Click "New Application" and name it whatever you wish.
 5. Click "Bot" under "Settings" and select "Add Bot."
 6. Ensure that "Public Bot" Is checked. That way, your bot can be added to the club testing server where other members can check out new features you've added.
-7. If you plan on making changes to how the bot interacts with Google (CheckIn command) Scroll down to "Privileged Gateway Intents" and check "Server Members Intent." This allows to bot to cache members that join the server and assign them the member role.
+7. If you plan on making changes to how the bot interacts with Google Sheets (CheckIn command) Scroll down to "Privileged Gateway Intents" and check "Server Members Intent." This allows to bot to cache members that join the server and assign them the member role.
 
 Now, add the bot account to a server:
 
