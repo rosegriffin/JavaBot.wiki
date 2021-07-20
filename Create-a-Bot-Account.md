@@ -28,3 +28,4 @@ Now, add the bot account to a server:
     * Attach Files
     * Read Message History
 11. Copy the URL above, under scopes, and paste it in your browser. You should now be able to add the bot to your server.
+12. Make note of your bot's token (Under "Token" in the "Bot" section) as you will need it later.
