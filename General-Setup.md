@@ -1,4 +1,4 @@
-Other than step 1, the steps in this guide are for Eclipse.
+Other than step 1, the steps in this guide are for Eclipse. If you are using something else, search "how to import git project in [your IDE]" and "how to change run configurations in [your IDE]." Also ensure your IDE has Maven support.
 
 ***
 
