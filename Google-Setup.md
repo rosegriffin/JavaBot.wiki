@@ -5,6 +5,8 @@ It is assumed that you have already set up your own server for testing, created 
 ***
 
 First, you must obtain OAuth credentials in order to access Google Sheets through the bot. Do not upload it and the tokens folder to Github.
+
+### Obtaining OAuth Credentials
 1. Go to the [Google Cloud Console.](https://console.cloud.google.com/getting-started)
 2. Click Select a project.
 3. Click "New Project" and name it.
@@ -27,6 +29,8 @@ First, you must obtain OAuth credentials in order to access Google Sheets throug
 A new folder named "tokens" with a file named "StoredCredential" has now been created. You will no longer need to authenticate every time you run the bot. Delete this when you change the sheets scopes.
 
 When you attempt to use the CheckIn command at this point, you will get the message "Unable to get values from spreadsheet." This is because you haven't designated a spreadsheet to read from yet.
+
+### Reading from a spreadsheet
 1. Create a new spreadsheet. You may link it to a Google Form if you want. It should at least have a column dedicated to name and another to Discord Tag.
     * For example, here is my spreadsheet. Test is a user not in the server, while Rose is.
     
