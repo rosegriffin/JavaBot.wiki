@@ -2,7 +2,7 @@ Following the steps below will allow your bot to interact with Google Sheets. Ag
 
 It is assumed that you have already set up your own server for testing, created a member role, and enabled Discord developer mode. Your bot's role must be above the member role in order for people on the server to be assigned it.
 
-Again, do you not have to set this up if you don't plan on changing how the bot interacts with google sheets.
+Again, you do not have to set this up if you don't plan on changing how the bot interacts with google sheets.
 
 ***
 
