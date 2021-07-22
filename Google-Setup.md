@@ -2,6 +2,8 @@ Following the steps below will allow your bot to interact with Google Sheets. Ag
 
 It is assumed that you have already set up your own server for testing, created a member role, and enabled Discord developer mode. Your bot's role must be above the member role in order for people on the server to be assigned it.
 
+Again, do you not have to set this up if you don't plan on changing how the bot interacts with google sheets.
+
 ***
 
 First, you must obtain OAuth credentials in order to access Google Sheets through the bot. Do not upload it and the tokens folder to Github.
