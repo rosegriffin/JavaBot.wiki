@@ -14,8 +14,8 @@ Other than step 1, the steps in this guide are for Eclipse. If you are using som
    * Again, to obtain your token, go to [Discord Developer Portal](https://discord.com/developers/docs/intro) > Applications > Select your bot > Bot > and click copy under "Token."
 9. Click apply and run from the Bot class.
 
-Once running the bot, you will get the error _"java.io.FileNotFoundException: Credentials file not found."_
-If you don't plan on changing how the bot interacts with Google Sheets (CheckIn command), you may ignore this error since all it affects 
+Once running the bot, you will get the message _"Cannot find credentials.json"_ in your console.
+If you don't plan on changing how the bot interacts with Google Sheets (CheckIn command), you may ignore this since all it affects 
 is the CheckIn command.
 
 Otherwise, if you do wish to make changes to CheckIn, continue to the next page.
